@@ -14,6 +14,10 @@ Your game progress (soldiers, coins, upgrades, best wave and settings) is saved 
 
 If you are signed in to Google Play Games, the game reads your Play Games player ID and display name, and saves your game progress to your Google account so you can get it back on a new phone or after reinstalling. Google stores this data and also collects analytics and diagnostics for Play Games; see <https://policies.google.com/privacy>. We have no server and keep no copy. You can play without signing in. You can delete the saved data at any time in your Play Games profile (<https://play.google.com/games/profile>).
 
+## New places and events
+
+The game downloads new places and season events from our website, which is hosted by GitHub. Like any website visit, this shows GitHub your IP address. The game sends nothing about you or your progress. See <https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement>.
+
 ## Advertising
 
 The game shows ads from Google AdMob. To show and measure ads, AdMob may collect your device's advertising ID, approximate location from your IP address, device and app information, and how you interact with ads. Google's use of this data is described at <https://policies.google.com/technologies/partner-sites>. You can reset or delete your advertising ID, or opt out of personalized ads, in your device settings (Settings → Google → Ads, or Settings → Privacy → Ads). Where the law requires it (for example in the EU and UK), the game asks for your consent before ads are shown, using Google's consent form, and you can change your answer under Settings in the game.
