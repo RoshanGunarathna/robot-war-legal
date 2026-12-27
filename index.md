@@ -2,28 +2,31 @@
 title: "Robot War: Merge Defense — Privacy Policy"
 ---
 
-
-Last updated: November 5, 2026
+Last updated: December 27, 2026
 
 This policy explains what information the Robot War: Merge Defense game ("the game"), made by Roshan Gunarathna ("we"), collects and how it is used.
 
 ## Information the game stores on your device
 
-Your game progress (soldiers, coins, upgrades, best wave and settings) is saved only on your device. We do not receive it. It is deleted when you uninstall the game.
+Your game progress (soldiers, coins, upgrades, best wave and settings) is saved on your device. We do not receive it. The copy on your device is deleted when you uninstall the game.
+
+## Google Play Games (Android, optional)
+
+If you are signed in to Google Play Games, the game reads your Play Games player ID and display name, and saves your game progress to your Google account so you can get it back on a new phone or after reinstalling. Google stores this data and also collects analytics and diagnostics for Play Games; see <https://policies.google.com/privacy>. We have no server and keep no copy. You can play without signing in. You can delete the saved data at any time in your Play Games profile (<https://play.google.com/games/profile>).
 
 ## Advertising
 
-The game shows ads from Google AdMob. To show and measure ads, AdMob may collect your device's advertising ID, approximate location from your IP address, device and app information, and how you interact with ads. Google's use of this data is described at <https://policies.google.com/technologies/partner-sites>. You can reset or delete your advertising ID, or opt out of personalized ads, in your device settings (Settings → Google → Ads, or Settings → Privacy → Ads). Where the law requires it (for example in the EU and UK), the game asks for your consent before personalized ads are shown.
+The game shows ads from Google AdMob. To show and measure ads, AdMob may collect your device's advertising ID, approximate location from your IP address, device and app information, and how you interact with ads. Google's use of this data is described at <https://policies.google.com/technologies/partner-sites>. You can reset or delete your advertising ID, or opt out of personalized ads, in your device settings (Settings → Google → Ads, or Settings → Privacy → Ads). Where the law requires it (for example in the EU and UK), the game asks for your consent before ads are shown, using Google's consent form, and you can change your answer under Settings in the game.
 
 ## In-app purchases
 
-If you buy something in the game, the payment is handled by Google Play. We use RevenueCat to check which purchases you own. RevenueCat receives an anonymous app user ID and your purchase history, not your payment details. See <https://www.revenuecat.com/privacy>.
+The game has no in-app purchases. Version 1.0.2 and earlier contain RevenueCat software, prepared for purchases that were never offered. It may create an anonymous app user ID. See <https://www.revenuecat.com/privacy>. Newer versions do not contain it.
 
 ## Ratings and feedback
 
 After some boss waves the game may ask Google Play (or the App Store) to show its rating window. Your rating goes to the store, not to us.
 
-If you use "Send feedback" in the pause menu, your message, any screenshot you choose to attach (you can draw on it before sending) and your email address, if you choose to give it, are sent to us through Wiredash, along with the wave you are on, your best wave, the app version and basic device information (model, operating system, language, screen size). The Wiredash software in the game also creates a random installation ID and reports the game's first launch, without your name or contact details. Wiredash stores this data in the European Union. See <https://docs.wiredash.com/company/privacy>. We use feedback only to fix problems and improve the game, and you can ask us to delete a report at any time.
+If you use "Send feedback" in the game's settings, your message, any screenshot you choose to attach (you can draw on it before sending) and your email address, if you choose to give it, are sent to us through Wiredash, along with the wave you are on, your best wave, the app version and basic device information (model, operating system, language, screen size). The Wiredash software in the game also creates a random installation ID and reports the game's first launch, without your name or contact details. Wiredash stores this data in the European Union. See <https://docs.wiredash.com/company/privacy>. We use feedback only to fix problems and improve the game, and you can ask us to delete a report at any time.
 
 ## Children
 
@@ -35,7 +38,7 @@ Data sent by the services above is encrypted in transit.
 
 ## Your choices
 
-You can stop all collection by uninstalling the game. For data held by Google, RevenueCat or Wiredash, use the links above. For questions or deletion requests, contact us.
+You can stop all collection by uninstalling the game. For data held by Google or Wiredash, use the links above. For questions or deletion requests, contact us.
 
 ## Deleting your data
 
@@ -44,7 +47,7 @@ Robot War: Merge Defense, by Roshan Gunarathna. To ask us to delete data:
 2. If you sent feedback, include the email address you gave in the form or the date you sent it, so we can find your reports.
 3. We delete your feedback reports (message, screenshots, email address, device details) and the matching Wiredash installation data within 30 days and confirm by email. We keep nothing else about you.
 
-Your game progress is stored only on your device: uninstalling the game or clearing its storage deletes it. Advertising data is held by Google; reset or delete your advertising ID in your device settings. Purchase records are kept by Google Play and RevenueCat as required for your purchases and refunds.
+Uninstalling the game or clearing its storage deletes the progress on your device. If you used Google Play Games, delete the copy in your Google account in your Play Games profile (<https://play.google.com/games/profile>). Advertising data is held by Google; reset or delete your advertising ID in your device settings.
 
 ## Changes
 
