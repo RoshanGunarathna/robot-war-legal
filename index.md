@@ -2,7 +2,7 @@
 title: "Robot War: Merge & Shoot — Privacy Policy"
 ---
 
-Last updated: December 27, 2026
+Last updated: December 28, 2026
 
 This policy explains what information the Robot War: Merge & Shoot game ("the game"), made by Roshan Gunarathna ("we"), collects and how it is used.
 
@@ -20,7 +20,7 @@ The game downloads new places and season events from our website, which is hoste
 
 ## Play statistics (Android)
 
-To improve the game, we use Google Analytics for Firebase to count how it is played: for example which wave is played, whether it is won, which upgrades are bought and whether reward videos are watched. Google also records a random app instance ID, device and app information and your approximate location from your IP address. We do not use your name, email address or advertising ID for this. Where the law requires consent for it (the European Economic Area, the UK and Switzerland), these statistics are not collected. Uninstalling the game ends the collection. See <https://firebase.google.com/support/privacy>.
+To improve the game, we use Google Analytics for Firebase to count how it is played: for example which wave is played, whether it is won, which upgrades are bought and whether reward videos are watched. Google also records a random app instance ID, device and app information and your approximate location from your IP address. We do not use your name, email address or advertising ID for this. Where the law requires consent for it (the European Economic Area, the UK and Switzerland), these statistics are not collected. We link these statistics with Google AdMob and Google Play, so we can see how ads and purchases perform and improve them. Google may use the shared data under its own terms. Uninstalling the game ends the collection. See <https://firebase.google.com/support/privacy>.
 
 ## Advertising
 
