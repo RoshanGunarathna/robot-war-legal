@@ -1,10 +1,10 @@
 ---
-title: "Robot War: Merge Defense — Privacy Policy"
+title: "Robot War: Merge & Shoot — Privacy Policy"
 ---
 
 Last updated: December 27, 2026
 
-This policy explains what information the Robot War: Merge Defense game ("the game"), made by Roshan Gunarathna ("we"), collects and how it is used.
+This policy explains what information the Robot War: Merge & Shoot game ("the game"), made by Roshan Gunarathna ("we"), collects and how it is used.
 
 ## Information the game stores on your device
 
@@ -50,7 +50,7 @@ You can stop all collection by uninstalling the game. For data held by Google or
 
 ## Deleting your data
 
-Robot War: Merge Defense, by Roshan Gunarathna. To ask us to delete data:
+Robot War: Merge & Shoot, by Roshan Gunarathna. To ask us to delete data:
 1. Email <roshanrnofficial@gmail.com> with the subject "Robot War data deletion".
 2. If you sent feedback, include the email address you gave in the form or the date you sent it, so we can find your reports.
 3. We delete your feedback reports (message, screenshots, email address, device details) and the matching Wiredash installation data within 30 days and confirm by email. We keep nothing else about you.

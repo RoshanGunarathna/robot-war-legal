@@ -1,6 +1,6 @@
 # robot-war-legal
 
-Privacy policy for the Android game **Robot War: Merge Defense**
+Privacy policy for the Android game **Robot War: Merge & Shoot**
 (`com.roshangunarathna.robotwar`), published with GitHub Pages at
 https://roshangunarathna.github.io/robot-war-legal/
 
