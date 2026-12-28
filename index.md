@@ -22,6 +22,10 @@ The game downloads new places and season events from our website, which is hoste
 
 To improve the game, we use Google Analytics for Firebase to count how it is played: for example which wave is played, whether it is won, which upgrades are bought and whether reward videos are watched. Google also records a random app instance ID, device and app information and your approximate location from your IP address. We do not use your name, email address or advertising ID for this. Where the law requires consent for it (the European Economic Area, the UK and Switzerland), these statistics are not collected. We link these statistics with Google AdMob and Google Play, so we can see how ads and purchases perform and improve them. Google may use the shared data under its own terms. Uninstalling the game ends the collection. See <https://firebase.google.com/support/privacy>.
 
+## Crash reports (Android)
+
+If the game crashes or has an error, Google Firebase Crashlytics sends us a report with your device model, Android version, game version, a random installation ID, and the wave you were playing. We use it only to fix problems. These reports are not sent where the law requires consent (the European Economic Area, the UK and Switzerland). See <https://firebase.google.com/support/privacy>.
+
 ## Advertising
 
 The game shows ads from Google AdMob. To show and measure ads, AdMob may collect your device's advertising ID, approximate location from your IP address, device and app information, and how you interact with ads. Google's use of this data is described at <https://policies.google.com/technologies/partner-sites>. You can reset or delete your advertising ID, or opt out of personalized ads, in your device settings (Settings → Google → Ads, or Settings → Privacy → Ads). Where the law requires it (for example in the EU and UK), the game asks for your consent before ads are shown, using Google's consent form, and you can change your answer under Settings in the game.
