@@ -2,7 +2,7 @@
 title: "Robot War: Merge & Shoot — Privacy Policy"
 ---
 
-Last updated: December 28, 2026
+Last updated: December 29, 2026
 
 This policy explains what information the Robot War: Merge & Shoot game ("the game"), made by Roshan Gunarathna ("we"), collects and how it is used.
 
@@ -12,7 +12,7 @@ Your game progress (soldiers, coins, upgrades, best wave and settings) is saved 
 
 ## Google Play Games (Android, optional)
 
-If you are signed in to Google Play Games, the game reads your Play Games player ID and display name, and saves your game progress to your Google account so you can get it back on a new phone or after reinstalling. Google stores this data and also collects analytics and diagnostics for Play Games; see <https://policies.google.com/privacy>. We have no server and keep no copy. You can play without signing in. You can delete the saved data at any time in your Play Games profile (<https://play.google.com/games/profile>).
+If you are signed in to Google Play Games, the game reads your Play Games player ID and display name, and saves your game progress to your Google account so you can get it back on a new phone or after reinstalling. Google stores this data and also collects analytics and diagnostics for Play Games; see <https://policies.google.com/privacy>. We have no server and keep no copy. If you are signed in, your highest wave is sent to the game's ranking in Google Play Games, where other players can see it with your Play Games name and picture; you can change who sees your activity in your Play Games profile. You can play without signing in. You can delete the saved data at any time in your Play Games profile (<https://play.google.com/games/profile>).
 
 ## New places and events
 
