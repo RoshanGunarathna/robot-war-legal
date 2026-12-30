@@ -2,7 +2,7 @@
 title: "Robot War: Merge & Shoot — Privacy Policy"
 ---
 
-Last updated: December 29, 2026
+Last updated: December 30, 2026
 
 This policy explains what information the Robot War: Merge & Shoot game ("the game"), made by Roshan Gunarathna ("we"), collects and how it is used.
 
@@ -12,11 +12,11 @@ Your game progress (soldiers, coins, upgrades, best wave and settings) is saved 
 
 ## Google Play Games (Android, optional)
 
-If you are signed in to Google Play Games, the game reads your Play Games player ID and display name, and saves your game progress to your Google account so you can get it back on a new phone or after reinstalling. Google stores this data and also collects analytics and diagnostics for Play Games; see <https://policies.google.com/privacy>. We have no server and keep no copy. If you are signed in, your highest wave is sent to the game's ranking in Google Play Games, where other players can see it with your Play Games name and picture; you can change who sees your activity in your Play Games profile. You can play without signing in. You can delete the saved data at any time in your Play Games profile (<https://play.google.com/games/profile>).
+If you are signed in to Google Play Games, the game reads your Play Games player ID and display name, and saves your game progress to your Google account so you can get it back on a new phone or after reinstalling. Google stores this data and also collects analytics and diagnostics for Play Games; see <https://policies.google.com/privacy>. We keep no copy of your game progress. If you are signed in, your highest wave is sent to the game's ranking in Google Play Games, where other players can see it with your Play Games name and picture. To keep false scores out of the ranking, the game first asks Google (Play Integrity) whether the phone and the app are genuine, and sends your Play Games player ID, your highest wave and Google's answer to a small program of ours hosted by Cloudflare. It keeps only a code made from your player ID (not the ID itself), your highest confirmed wave and the time, and nothing else about you; write to us to have this deleted. As for the ranking itself, you can change who sees your activity in your Play Games profile. You can play without signing in. You can delete the saved data at any time in your Play Games profile (<https://play.google.com/games/profile>).
 
 ## New places and events
 
-The game downloads new places and season events from our website, which is hosted by GitHub. Like any website visit, this shows GitHub your IP address. The game sends nothing about you or your progress. See <https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement>.
+The game downloads new places and season events from our website, which is hosted by Cloudflare and, as a backup, by GitHub. Like any website visit, this shows them your IP address. The game sends nothing about you or your progress. See <https://www.cloudflare.com/privacypolicy/> and <https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement>.
 
 ## Play statistics (Android)
 
@@ -57,7 +57,7 @@ You can stop all collection by uninstalling the game. For data held by Google or
 Robot War: Merge & Shoot, by Roshan Gunarathna. To ask us to delete data:
 1. Email <roshanrnofficial@gmail.com> with the subject "Robot War data deletion".
 2. If you sent feedback, include the email address you gave in the form or the date you sent it, so we can find your reports.
-3. We delete your feedback reports (message, screenshots, email address, device details) and the matching Wiredash installation data within 30 days and confirm by email. We keep nothing else about you.
+3. We delete your feedback reports (message, screenshots, email address, device details) and the matching Wiredash installation data within 30 days and confirm by email. For the ranking check's code, wave and time, also send your Play Games player ID so we can find them. We keep nothing else about you.
 
 Uninstalling the game or clearing its storage deletes the progress on your device. If you used Google Play Games, delete the copy in your Google account in your Play Games profile (<https://play.google.com/games/profile>). Advertising data is held by Google; reset or delete your advertising ID in your device settings.
 
